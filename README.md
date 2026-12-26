@@ -29,6 +29,13 @@ Der Launcher hält das Spiel und sich selbst aktuell. Vom Spiel lädt er nur, wa
 
 Öffne in Windows **Einstellungen > Apps > Installierte Apps** und deinstalliere **Toy Shooter Launcher**. Das heruntergeladene Spiel wird dabei mit gelöscht.
 
+## Entwickler
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/bilder/celdu-games.svg">
+  <img src="docs/bilder/celdu-games-hell.svg" width="220" alt="Celdu Games">
+</picture>
+
 ## Lizenz
 
 Alle Rechte vorbehalten. Die Lizenzen der verwendeten Bausteine liegen als `LIZENZEN.txt` im Programmordner.

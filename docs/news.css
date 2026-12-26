@@ -48,6 +48,7 @@ kbd { min-width: 32px; padding: 3px 9px 4px; background: #fff; border: 1px solid
 .laden { position: absolute; inset: auto 0 0; padding: 90px 28px 22px; color: var(--paper); font-size: 15px;
   background: linear-gradient(#2B2D4200, #2B2D42E6 45%, #2B2D42); }
 .laden p { margin: 14px 0 0; }
+.titel .studio { display: inline-block; width: 148px; height: 30px; margin-left: 8px; vertical-align: middle; mask-image: none; }
 .knopf { display: block; padding: 15px 16px; background: var(--yellow); color: var(--ink); border-radius: 10px; box-shadow: 0 6px 0 var(--yellow-dark);
   font: 700 27px/1.2 var(--display); font-stretch: condensed; text-align: center; text-decoration: none; }
 .knopf:hover { background: #FFD866; }
