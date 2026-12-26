@@ -4,7 +4,7 @@
 
 # Toy Shooter
 
-**[Launcher herunterladen](https://github.com/CelduinX/toy-shooter-launcher/releases/latest/download/ToyShooterLauncher-win-Setup.exe)** für Windows 10 und 11 (64 Bit)
+**[Launcher herunterladen](https://github.com/CelduinX/toy-shooter-launcher/releases/latest/download/ToyShooterLauncher-Setup.exe)** für Windows 10 und 11 (64 Bit)
 
 [News zum Spiel](https://celduinx.github.io/toy-shooter-launcher/)
 
@@ -12,22 +12,22 @@
 
 ## Installieren
 
-1. Lade den Launcher oben herunter und öffne `ToyShooterLauncher-win-Setup.exe`.
-2. Der Launcher installiert sich ohne weitere Fragen und startet. Administratorrechte braucht er dafür nicht. Auf dem Desktop und im Startmenü findest du ihn als **Toy Shooter Launcher**.
+1. Lade den Launcher oben herunter und öffne `ToyShooterLauncher-Setup.exe`.
+2. Klicke dich durch den Installer. Administratorrechte braucht er nicht. Danach findest du den **Toy Shooter Launcher** im Startmenü und auf dem Desktop.
 
 **Windows warnt vor der Datei?** Der Launcher ist noch neu und nicht signiert, deshalb kann „Der Computer wurde durch Windows geschützt“ erscheinen. Klicke dann auf **Weitere Informationen** und **Trotzdem ausführen**. Mach das nur, wenn du die Datei von dieser Seite hast.
 
 ## Spielen
 
-Klicke auf **Spielen**. Beim ersten Mal fragt der Launcher, wo `ToyShooter.exe` liegt, und merkt sich den Ort. Das Spiel selbst ist im Launcher noch nicht enthalten.
+Zum Spielen brauchst du einen **Freischaltcode**. Gib ihn beim ersten Start ein und klicke auf **Freischalten**. Der Launcher lädt dann das Spiel herunter, das sind rund 200 MB. Danach klickst du auf **Spielen**. Den Code musst du nur einmal eingeben.
 
 ## Updates
 
-Der Launcher sucht selbst nach neuen Versionen und spielt sie ein, sobald du ihn schließt. Du musst hier nichts erneut herunterladen.
+Der Launcher hält das Spiel und sich selbst aktuell. Vom Spiel lädt er nur, was sich geändert hat. Eine neue Version des Launchers wird eingespielt, sobald du ihn schließt. Du musst hier nichts erneut herunterladen.
 
 ## Entfernen
 
-Öffne in Windows **Einstellungen > Apps > Installierte Apps** und deinstalliere **Toy Shooter Launcher**. Das Spiel bleibt dabei erhalten.
+Öffne in Windows **Einstellungen > Apps > Installierte Apps** und deinstalliere **Toy Shooter Launcher**. Das heruntergeladene Spiel wird dabei mit gelöscht.
 
 ## Lizenz
 
