@@ -1,10 +1,39 @@
 [
   {
     "datum": "2026-12-26",
+    "titel": "Neuer Look für Launcher und News",
+    "bild": "bilder/bastelecke.jpg",
+    "bildtext": "Blick über den Basteltisch, auf dem Tick zwischen Bauklötzen steht.",
+    "text": [
+      "Der Launcher zeigt jetzt Tick und die Bastelecke, direkt aus dem Spiel. Beim Herunterladen siehst du den Fortschritt auch in der Taskleiste.",
+      "Neue Beiträge sind hier mit „Neu“ markiert. Ganz unten findest du die Steuerung."
+    ]
+  },
+  {
+    "datum": "2026-12-26",
+    "titel": "Klötzchentacker",
+    "bild": "bilder/tacker.jpg",
+    "bildtext": "Tick zielt über den Tisch auf mehrere Zielscheiben, eine leuchtet grün.",
+    "text": [
+      "Ein alter Bürotacker, der Klemmbausteine im Dauerfeuer verschießt. 30 Schuss, danach steckt Tick einen neuen Klötzchenstapel auf.",
+      "Leuchtet ein Ziel grün, ist es erledigt."
+    ]
+  },
+  {
+    "datum": "2026-12-26",
+    "titel": "Stempelhammer",
+    "bild": "bilder/hammer.jpg",
+    "bildtext": "Tick hält den Stempelhammer über der Schulter.",
+    "text": [
+      "Zwei Bürostempel, eine Schraubzwinge, ein Besenstiel. Jeder Treffer hinterlässt einen Abdruck.",
+      "Halte die linke Maustaste für den schweren Schlag."
+    ]
+  },
+  {
+    "datum": "2026-12-26",
     "titel": "Der Launcher ist da",
     "text": [
-      "Ab jetzt startest du Toy Shooter über den Launcher. Er lädt das Spiel für dich herunter und zeigt dir hier alle Neuigkeiten. Beim ersten Start gibst du einmal deinen Freischaltcode ein.",
-      "Spiel und Launcher bleiben von selbst aktuell, du musst nur einmal installieren."
+      "Er lädt das Spiel für dich herunter und hält es aktuell. Beim ersten Start gibst du einmal deinen Freischaltcode ein."
     ]
   }
 ]
