@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'self'; img-src 'self'">
+<title>Toy Shooter News</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink: #2B2D42; --paper: #FAF7F0; --card: #F2E3C6; --yellow: #FFC93C; --link: #1B5CA3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 36px 32px 64px; }
+  h1 { margin: 0 0 28px; font-size: 34px; font-weight: 900; line-height: 1.1; }
+  article { padding: 0 0 32px; }
+  article + article { padding-top: 32px; border-top: 2px solid var(--card); }
+  time { display: inline-block; padding: 2px 10px; border-radius: 4px; background: var(--yellow); font-size: 14px; font-weight: 700; }
+  h2 { margin: 10px 0 8px; font-size: 24px; font-weight: 800; line-height: 1.2; }
+  p { margin: 0 0 12px; overflow-wrap: anywhere; }
+  img { display: block; width: 100%; height: auto; margin: 16px 0; border-radius: 8px; }
+  a { color: var(--link); font-weight: 600; }
+  a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>News</h1>
+  <div id="news" aria-live="polite"><p>News werden geladen …</p></div>
+  <noscript><p>Für die News wird JavaScript gebraucht.</p></noscript>
+</main>
+<script src="news.js"></script>
+</body>
+</html>
