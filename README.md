@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="140" alt="">
+<img src="docs/bilder/titel.jpg" width="820" alt="Der Spielzeugroboter Tick steht mit seinem Klötzchentacker auf dem Basteltisch.">
 
 # Toy Shooter
 

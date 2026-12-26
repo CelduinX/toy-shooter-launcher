@@ -3,29 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self'; font-src 'self'">
 <meta name="description" content="Neuigkeiten, Steuerung und Download für Toy Shooter.">
-<title>Toy Shooter News</title>
+<title>Toy Shooter</title>
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="news.css">
 <script src="ort.js"></script>
 </head>
 <body>
 <header class="titel">
-  <img src="bilder/titel.jpg" width="900" height="1500" alt="Toy Shooter. Der Spielzeugroboter Tick steht mit seinem Klötzchentacker auf dem Basteltisch.">
-  <div class="laden">
+  <img class="szene" src="bilder/titel.jpg" width="2560" height="1440" alt="Der Spielzeugroboter Tick steht mit seinem Klötzchentacker auf dem Basteltisch.">
+  <img class="studio" src="bilder/celdu-games.svg" width="148" height="30" alt="Celdu Games">
+  <div class="start">
+    <h1><img src="bilder/schriftzug.svg" width="913" height="313" alt="Toy Shooter"></h1>
     <a class="knopf" href="https://github.com/CelduinX/toy-shooter-launcher/releases/latest/download/ToyShooterLauncher-Setup.exe">Launcher herunterladen</a>
     <p>Windows 10 und 11. Zum Spielen brauchst du einen Freischaltcode.</p>
-    <p>Ein Spiel von <img class="studio" src="bilder/celdu-games.svg" width="148" height="30" alt="Celdu Games"></p>
   </div>
 </header>
 <main>
-  <h1>News</h1>
-  <div id="news" aria-live="polite"><p class="zettel">News werden geladen …</p></div>
-  <noscript><p class="zettel">Für die News wird JavaScript gebraucht.</p></noscript>
+  <h2 id="neues">News</h2>
+  <div id="news" class="karten" aria-live="polite"><p>News werden geladen …</p></div>
+  <noscript><p>Für die News wird JavaScript gebraucht.</p></noscript>
 
-  <section class="zettel steuerung" aria-labelledby="steuerung">
-    <h2 id="steuerung">Steuerung</h2>
+  <details id="steuerung">
+    <summary>Steuerung</summary>
     <dl>
       <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Laufen</dd></div>
       <div><dt><kbd>Umschalt</kbd></dt><dd>Rennen</dd></div>
@@ -37,7 +38,7 @@
       <div><dt><kbd>1</kbd><kbd>2</kbd><kbd>Mausrad</kbd></dt><dd>Waffe wechseln</dd></div>
       <div><dt><kbd>Esc</kbd></dt><dd>Maus freigeben</dd></div>
     </dl>
-  </section>
+  </details>
 </main>
 <script src="news.js"></script>
 </body>

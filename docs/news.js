@@ -16,15 +16,8 @@ function element(tag, text) {
   return node;
 }
 
-function note(text) {
-  const node = element("p", text);
-  node.className = "zettel";
-  return node;
-}
-
 function article(entry) {
   const node = element("article");
-  node.className = entry.bild ? "zettel mit-bild" : "zettel";
   if (entry.bild) {
     const image = element("img");
     image.src = entry.bild;
@@ -42,7 +35,7 @@ function article(entry) {
     badge.className = "neu";
     time.prepend(badge);
   }
-  text.append(time, element("h2", entry.titel));
+  text.append(time, element("h3", entry.titel));
   for (const absatz of entry.text) text.append(element("p", absatz));
   if (entry.link && entry.link.startsWith("https://")) {
     const link = element("a", entry.linktext || "Mehr dazu");
@@ -67,9 +60,12 @@ async function load() {
     try { localStorage.setItem("gesehen", JSON.stringify(entries.map(key))); } catch { /* nicht wichtig */ }
   } catch {
     // Bereits gezeigte Beiträge bleiben stehen, wenn das Netz kurz weg ist.
-    if (!shown) box.replaceChildren(note("Die News sind gerade nicht erreichbar. Gleich wird es noch mal versucht."));
+    if (!shown) box.replaceChildren(element("p", "Die News sind gerade nicht erreichbar. Gleich wird es noch mal versucht."));
   }
 }
+
+// Im Browser ist Platz genug, im Launcher bleibt die Liste zugeklappt.
+document.getElementById("steuerung").open = !document.documentElement.classList.contains("im-launcher");
 
 load();
 setInterval(load, 5 * 60 * 1000);

@@ -1,19 +1,9 @@
 [
   {
     "datum": "2026-12-26",
-    "titel": "Neuer Look für Launcher und News",
-    "bild": "bilder/bastelecke.jpg",
-    "bildtext": "Blick über den Basteltisch, auf dem Tick zwischen Bauklötzen steht.",
-    "text": [
-      "Der Launcher zeigt jetzt Tick und die Bastelecke, direkt aus dem Spiel. Beim Herunterladen siehst du den Fortschritt auch in der Taskleiste.",
-      "Neue Beiträge sind hier mit „Neu“ markiert. Ganz unten findest du die Steuerung."
-    ]
-  },
-  {
-    "datum": "2026-12-26",
     "titel": "Klötzchentacker",
     "bild": "bilder/tacker.jpg",
-    "bildtext": "Tick zielt über den Tisch auf mehrere Zielscheiben, eine leuchtet grün.",
+    "bildtext": "Der Klötzchentacker in Ticks Händen, von Nahem.",
     "text": [
       "Ein alter Bürotacker, der Klemmbausteine im Dauerfeuer verschießt. 30 Schuss, danach steckt Tick einen neuen Klötzchenstapel auf.",
       "Leuchtet ein Ziel grün, ist es erledigt."
@@ -32,6 +22,8 @@
   {
     "datum": "2026-12-26",
     "titel": "Der Launcher ist da",
+    "bild": "bilder/bastelecke.jpg",
+    "bildtext": "Tick steht zwischen Bauklötzen auf dem Basteltisch.",
     "text": [
       "Er lädt das Spiel für dich herunter und hält es aktuell. Beim ersten Start gibst du einmal deinen Freischaltcode ein."
     ]
