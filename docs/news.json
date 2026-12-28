@@ -1,31 +1,12 @@
 [
   {
-    "datum": "2026-12-26",
-    "titel": "Klötzchentacker",
-    "bild": "bilder/tacker.jpg",
-    "bildtext": "Der Klötzchentacker in Ticks Händen, von Nahem.",
+    "datum": "2026-12-25",
+    "titel": "Entwicklungsstart",
+    "bild": "bilder/werkstatt.jpg",
+    "bildtext": "Tick und Korbinian stehen auf der Werkbank in der Werkstatt.",
     "text": [
-      "Ein alter Bürotacker, der Klemmbausteine im Dauerfeuer verschießt. 30 Schuss, danach steckt Tick einen neuen Klötzchenstapel auf.",
-      "Leuchtet ein Ziel grün, ist es erledigt."
-    ]
-  },
-  {
-    "datum": "2026-12-26",
-    "titel": "Stempelhammer",
-    "bild": "bilder/hammer.jpg",
-    "bildtext": "Tick hält den Stempelhammer über der Schulter.",
-    "text": [
-      "Zwei Bürostempel, eine Schraubzwinge, ein Besenstiel. Jeder Treffer hinterlässt einen Abdruck.",
-      "Halte die linke Maustaste für den schweren Schlag."
-    ]
-  },
-  {
-    "datum": "2026-12-26",
-    "titel": "Der Launcher ist da",
-    "bild": "bilder/bastelecke.jpg",
-    "bildtext": "Tick steht zwischen Bauklötzen auf dem Basteltisch.",
-    "text": [
-      "Er lädt das Spiel für dich herunter und hält es aktuell. Beim ersten Start gibst du einmal deinen Freischaltcode ein."
+      "Die Entwicklung von Toy Shooter hat begonnen. Du spielst einen Roboter aus Spielzeug und Alltagsdingen und trittst online gegen andere an.",
+      "Das Spiel ist noch ganz am Anfang. Was sich tut, liest du hier."
     ]
   }
 ]

@@ -1,28 +1,39 @@
 /* Farben wie im Launcher (App.xaml) */
-@font-face { font-family: Poppins; font-weight: 800; src: url("schrift/Poppins-ExtraBold.ttf"); font-display: swap; }
+@font-face { font-family: "Baloo 2"; font-weight: 500; src: url("schrift/baloo2-500.woff2"); font-display: swap; }
+@font-face { font-family: "Baloo 2"; font-weight: 700; src: url("schrift/baloo2-700.woff2"); font-display: swap; }
 :root {
-  --night: #151622; --card: #212335; --line: #353850; --paper: #FAF7F0; --text: #D5D8E3; --muted: #A9AEC2; --yellow: #FFC93C;
-  --display: Poppins, "Segoe UI", system-ui, sans-serif;
+  --night: #141524; --card: #1F2133; --card-top: #2C2F47; --line: #3A3D50; --edge: #6A6E80; --paper: #FAF7F0; --text: #DADDE6; --muted: #C3C9D6;
+  --yellow: #FFC93C; --yellow-deep: #B87A12; --ink: #2B2D42;
+  --font: "Baloo 2", "Segoe UI", system-ui, sans-serif;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html { background: var(--night); scrollbar-color: #4A4E6B transparent; scrollbar-width: thin; }
-body { margin: 0; color: var(--text); font: 16px/1.55 "Segoe UI", system-ui, sans-serif; }
+html { background: var(--night); }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: #3F4363; border: 2px solid var(--night); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #5A5F85; }
+body { margin: 0; color: var(--text); font: 500 18px/1.45 var(--font); }
 main { max-width: 1280px; margin: 0 auto; padding: 64px 40px 80px; }
-h2, h3, summary { margin: 0; color: var(--paper); font-family: var(--display); font-weight: 800; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
-h2 { margin-bottom: 24px; font-size: 32px; }
-h3 { font-size: 20px; }
-p { margin: 8px 0 0; overflow-wrap: anywhere; text-wrap: pretty; }
+h2, h3, summary { margin: 0; color: var(--paper); font-weight: 700; line-height: 1.2; text-wrap: balance; }
+h2 { margin-bottom: 24px; font-size: 36px; }
+h3 { font-size: 24px; }
+p { margin: 6px 0 0; overflow-wrap: anywhere; text-wrap: pretty; }
 a { color: var(--yellow); }
 :focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
 
 .karten { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px; }
-article { overflow: hidden; background: var(--card); border-radius: 8px; }
+article { position: relative; overflow: hidden; background: linear-gradient(var(--card-top), var(--card)); border-radius: 14px;
+  box-shadow: 0 6px 16px #00000059; }
+/* Der Rand liegt über dem Bild */
+article::after { content: ""; position: absolute; inset: 0; border: 1px solid #FFFFFF1F; border-radius: inherit; pointer-events: none;
+  transition: border-color .15s; }
+article:hover::after { border-color: #FFC93C99; }
 article img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--line); }
 article .text { padding: 20px 22px 24px; }
-article a { display: inline-block; margin-top: 12px; font-weight: 600; }
-time { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; color: var(--muted); font-size: 14px; }
-.neu { padding: 1px 8px; background: var(--yellow); color: var(--night); border-radius: 4px; font-size: 13px; font-weight: 700; }
+article a { display: inline-block; margin-top: 12px; font-weight: 700; }
+time { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; color: var(--muted); font-size: 16px; }
+.neu { padding: 1px 9px; background: linear-gradient(#FFDC70, #FFBE2B); color: var(--ink); border-radius: 6px; font-size: 14px; font-weight: 700; }
+img + .text .neu { position: absolute; top: 12px; left: 12px; padding: 2px 11px; border-radius: 8px; font-size: 15px; box-shadow: 0 2px 0 #B87A12; }
 
 details { margin-top: 64px; border-top: 1px solid var(--line); padding-top: 28px; }
 summary { width: fit-content; font-size: 24px; cursor: pointer; }
@@ -31,33 +42,33 @@ dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 38
 dl div { display: grid; grid-template-columns: 170px 1fr; gap: 4px 16px; align-items: center; padding: 10px 0; }
 dt { display: flex; flex-wrap: wrap; gap: 5px; }
 dd { margin: 0; }
-kbd { min-width: 30px; padding: 3px 9px; background: var(--card); border: 1px solid #4A4E6B; border-radius: 5px; color: var(--paper);
-  font: 600 14px/1.4 "Segoe UI", system-ui, sans-serif; text-align: center; }
+kbd { min-width: 30px; padding: 3px 9px; background: var(--card); border: 2px solid var(--edge); border-radius: 6px; color: var(--paper);
+  font: 700 15px/1.3 var(--font); text-align: center; }
 
 /* Titelbild und Download nur im normalen Browser, im Launcher stehen sie daneben */
 .titel { position: relative; display: flex; align-items: flex-end; min-height: min(760px, 88vh); overflow: hidden; }
-.szene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 66% 30%; }
+.szene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 35%; }
 .titel::after { content: ""; position: absolute; inset: 0;
-  background: linear-gradient(#15162299, #15162200 18% 72%, #151622), radial-gradient(68% 85% at 0 100%, #151622F2, #151622C7 50%, #15162200); }
+  background: linear-gradient(#14152466, #14152400 18% 72%, #141524), radial-gradient(60% 90% at 0 100%, #141524E6, #141524A6 50%, #14152400); }
 .studio { position: absolute; z-index: 1; top: 32px; left: max(40px, (100% - 1280px) / 2 + 40px); }
 .start { position: relative; z-index: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 120px 40px 24px; }
 .start h1 { margin: 0 0 32px; }
-.start h1 img { display: block; width: clamp(250px, 40vw, 520px); height: auto; }
-.start p { margin-top: 16px; color: var(--paper); }
-.knopf { display: inline-block; padding: 17px 32px; background: var(--yellow); color: var(--night); border-radius: 8px;
-  font: 800 20px/1.4 var(--display); text-decoration: none; }
+.start h1 img { display: block; width: clamp(230px, 30vw, 400px); height: auto; }
+.start p { margin-top: 22px; color: var(--paper); }
+.knopf { display: inline-block; padding: 16px 32px 14px; background: linear-gradient(#FFDC70, #FFBE2B); color: var(--ink); border-radius: 14px;
+  box-shadow: 0 5px 0 var(--yellow-deep); font: 700 24px/1.3 var(--font); text-decoration: none; }
 .knopf:hover { background: #FFD769; }
-.knopf:active { background: #EDB526; }
+.knopf:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--yellow-deep); }
 
 .im-launcher .titel { display: none; }
-.im-launcher main { padding: 8px 20px 32px; }
-.im-launcher h2 { margin-bottom: 16px; font-size: 24px; }
-.im-launcher body { font-size: 15px; }
-.im-launcher h3 { font-size: 18px; }
+.im-launcher main { padding: 4px 20px 28px; }
+.im-launcher h2 { margin-bottom: 12px; font-size: 30px; }
+.im-launcher body { font-size: 16px; }
+.im-launcher h3 { font-size: 21px; }
 .im-launcher .karten { gap: 16px; }
-.im-launcher article .text { padding: 16px 18px 20px; }
+.im-launcher article .text { padding: 14px 18px 18px; }
 .im-launcher details { margin-top: 32px; padding-top: 20px; }
-.im-launcher summary { font-size: 18px; }
+.im-launcher summary { font-size: 20px; }
 @media (max-width: 560px) {
   main { padding: 40px 20px 56px; }
   .start { padding-inline: 20px; }

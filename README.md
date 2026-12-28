@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/bilder/titel.jpg" width="820" alt="Der Spielzeugroboter Tick steht mit seinem Klötzchentacker auf dem Basteltisch.">
+<img src="docs/bilder/titel.jpg" width="820" alt="Tick mit dem Klötzchentacker und Korbinian mit dem Stempelhammer in der Werkstatt.">
 
 # Toy Shooter
 
@@ -19,7 +19,7 @@
 
 ## Spielen
 
-Zum Spielen brauchst du einen **Freischaltcode**. Gib ihn beim ersten Start ein und klicke auf **Freischalten**. Der Launcher lädt dann das Spiel herunter, das sind rund 200 MB. Danach klickst du auf **Spielen**. Den Code musst du nur einmal eingeben.
+Zum Spielen brauchst du einen **Freischaltcode**. Klicke beim ersten Start auf **Konto anlegen** und gib ihn zusammen mit Benutzername und Passwort ein. Der Launcher lädt dann das Spiel herunter, das sind rund 200 MB. Danach klickst du auf **Spielen**. Den Code musst du nur einmal eingeben.
 
 ## Updates
 
